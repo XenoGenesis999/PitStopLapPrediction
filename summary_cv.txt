@@ -1,0 +1,37 @@
+Cross-validated rule-enhanced optimal pit stop regression
+
+Column mapping used:
+- Driver column (A): Driver
+- Lap column (B): LapNumber
+- Position column (F): Position
+- Pit flag column (M): PitNextLap
+- Race column: Race
+- Year column: Year
+- Points column: None
+
+Rule-enhanced labelled rows: 791
+Features used for training: 14
+
+Cross-validation metrics:
+model,MAE,RMSE,R2
+Random Forest Regression,1.293299620733249,3.0563605932306728,0.9389570702914672
+Linear Regression,2.1668773704171933,3.2342196881396976,0.9316457977522804
+Support Vector Regression,1.8419721871049304,3.6300125551356537,0.9138922105356562
+
+Top 3 racers:
+Driver,labelled_samples,avg_position,mean_optimal_pit_lap
+VER,3,2.0,31.333333333333332
+SAI,4,3.25,28.0
+NOR,6,3.3333333333333335,26.333333333333332
+
+Top 3 racer-wise evaluation:
+model,driver,samples,mean_actual_optimal_pit_lap,mean_predicted_optimal_pit_lap,mean_position,MAE,RMSE,R2
+Linear Regression,VER,3,31.333333333333332,30.0,2.0,2.6666666666666665,2.8284271247461903,0.9546027742749055
+Linear Regression,SAI,4,28.0,26.75,3.25,1.75,1.9364916731037085,0.9493243243243243
+Linear Regression,NOR,6,26.333333333333332,25.833333333333332,3.3333333333333335,1.5,1.7795130420052185,0.9185714285714286
+Random Forest Regression,VER,3,31.333333333333332,31.0,2.0,0.3333333333333333,0.5773502691896257,0.998108448928121
+Random Forest Regression,SAI,4,28.0,28.0,3.25,0.0,0.0,1.0
+Random Forest Regression,NOR,6,26.333333333333332,26.166666666666668,3.3333333333333335,0.16666666666666666,0.408248290463863,0.9957142857142857
+Support Vector Regression,VER,3,31.333333333333332,31.0,2.0,0.3333333333333333,0.5773502691896257,0.998108448928121
+Support Vector Regression,SAI,4,28.0,27.75,3.25,0.25,0.5,0.9966216216216216
+Support Vector Regression,NOR,6,26.333333333333332,26.333333333333332,3.3333333333333335,0.0,0.0,1.0

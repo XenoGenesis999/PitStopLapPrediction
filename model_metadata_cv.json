@@ -1,0 +1,25 @@
+{
+  "best_model_name": "Random Forest Regression",
+  "feature_columns": [
+    "Driver",
+    "Compound",
+    "Stint",
+    "TyreLife",
+    "Position",
+    "LapTime (s)",
+    "Race",
+    "Year",
+    "LapTime_Delta",
+    "Cumulative_Degradation",
+    "PitStop",
+    "RaceProgress",
+    "Normalized_TyreLife",
+    "Position_Change"
+  ],
+  "manual_excluded_features": [
+    "Driver",
+    "PitStop",
+    "Position",
+    "Position_Change"
+  ]
+}
